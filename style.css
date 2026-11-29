@@ -1,0 +1,7 @@
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:860px;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#1d2a22;background:#fbfbf8}
+a{color:#1f6b3a}
+figure{margin:24px 0}
+img{display:block;width:100%;height:auto;border-radius:6px}
+figcaption{font-size:.9rem;color:#55635a;margin-top:6px}
+h1{font-size:clamp(1.5rem,7vw,2rem);overflow-wrap:anywhere}
