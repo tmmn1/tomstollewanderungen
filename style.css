@@ -11,3 +11,4 @@ p img{margin:8px 0}
 .galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:20px 0}
 .galerie img{height:100%;aspect-ratio:4/3;object-fit:cover}
 main{overflow-wrap:break-word}
+footer{margin-top:40px;padding-top:12px;border-top:1px solid #cfd8d1;font-size:.9rem}
